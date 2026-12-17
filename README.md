@@ -8,6 +8,7 @@
 |---|---|---|
 | E-R 图 | [高清 PNG](images/ER图.png) · [矢量 PDF](docs/ER图.pdf) | [ER图.drawio](docs/sources/ER图.drawio) |
 | 用例图 | [17 个用例及对应编号](images/用例图.png) | [用例图.drawio](docs/sources/用例图.drawio) |
+| 主要流程图 | [高清 PNG](images/主要流程.png) · [矢量 PDF](docs/主要流程.pdf) · [Word 表格](docs/主要流程.docx) | [主要流程.drawio](docs/sources/主要流程.drawio) |
 | 跨职能泳道图 | [主流程、驳回与撤销、改派与接单、优先级设置与调整（四页 PDF）](docs/设施问题反馈与检修系统_泳道图_参考样式版.pdf) | [泳道图.drawio](docs/sources/泳道图.drawio) |
 
 ## 工单怎样流转
