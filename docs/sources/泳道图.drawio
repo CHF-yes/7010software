@@ -1,0 +1,593 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="drawio" version="32.7.4">
+  <diagram name="01 业务主流程" id="s1-1">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1700" pageHeight="1830" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="flow" vertex="1" parent="1" value="设施问题反馈与检修系统——01 业务主流程（S1）" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;swimlane;startSize=70;horizontal=1;collapsible=0;container=1;fillColor=#3f64a7;swimlaneFillColor=#ffffff;strokeColor=#36598f;fontColor=#ffffff;fontSize=32;fontStyle=0;align=left;spacingLeft=16;">
+          <mxGeometry x="20" y="20" width="1660" height="1790" as="geometry" />
+        </mxCell>
+        <mxCell id="lane-0" vertex="1" parent="flow" value="报修人（三类角色）" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;swimlane;startSize=60;horizontal=1;collapsible=0;container=1;fillColor=#3f64a7;swimlaneFillColor=#ffffff;strokeColor=#36598f;strokeWidth=1;fontColor=#ffffff;fontSize=24;fontStyle=0;">
+          <mxGeometry x="60" y="70" width="400" height="1720" as="geometry" />
+        </mxCell>
+        <mxCell id="lane-1" vertex="1" parent="flow" value="系统" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;swimlane;startSize=60;horizontal=1;collapsible=0;container=1;fillColor=#3f64a7;swimlaneFillColor=#ffffff;strokeColor=#36598f;strokeWidth=1;fontColor=#ffffff;fontSize=24;fontStyle=0;">
+          <mxGeometry x="460" y="70" width="400" height="1720" as="geometry" />
+        </mxCell>
+        <mxCell id="lane-2" vertex="1" parent="flow" value="管理人员" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;swimlane;startSize=60;horizontal=1;collapsible=0;container=1;fillColor=#3f64a7;swimlaneFillColor=#ffffff;strokeColor=#36598f;strokeWidth=1;fontColor=#ffffff;fontSize=24;fontStyle=0;">
+          <mxGeometry x="860" y="70" width="400" height="1720" as="geometry" />
+        </mxCell>
+        <mxCell id="lane-3" vertex="1" parent="flow" value="检修人员" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;swimlane;startSize=60;horizontal=1;collapsible=0;container=1;fillColor=#3f64a7;swimlaneFillColor=#ffffff;strokeColor=#36598f;strokeWidth=1;fontColor=#ffffff;fontSize=24;fontStyle=0;">
+          <mxGeometry x="1260" y="70" width="400" height="1720" as="geometry" />
+        </mxCell>
+        <mxCell id="phase-header" vertex="1" parent="flow" value="" style="rounded=0;fillColor=#3f64a7;strokeColor=#36598f;">
+          <mxGeometry x="0" y="70" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="phase-0" vertex="1" parent="flow" value="提交报修" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;fillColor=#3f64a7;strokeColor=#36598f;fontColor=#ffffff;fontSize=24;horizontal=0;">
+          <mxGeometry x="0" y="130" width="60" height="495" as="geometry" />
+        </mxCell>
+        <mxCell id="phase-1" vertex="1" parent="flow" value="审核与派单" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;fillColor=#3f64a7;strokeColor=#36598f;fontColor=#ffffff;fontSize=24;horizontal=0;">
+          <mxGeometry x="0" y="625" width="60" height="475" as="geometry" />
+        </mxCell>
+        <mxCell id="rule-1" vertex="1" parent="flow" value="" style="line;strokeColor=#36598f;strokeWidth=1;">
+          <mxGeometry x="60" y="625" width="1600" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="phase-2" vertex="1" parent="flow" value="接单与检修" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;fillColor=#3f64a7;strokeColor=#36598f;fontColor=#ffffff;fontSize=24;horizontal=0;">
+          <mxGeometry x="0" y="1100" width="60" height="400" as="geometry" />
+        </mxCell>
+        <mxCell id="rule-2" vertex="1" parent="flow" value="" style="line;strokeColor=#36598f;strokeWidth=1;">
+          <mxGeometry x="60" y="1100" width="1600" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="phase-3" vertex="1" parent="flow" value="完工与查看" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;fillColor=#3f64a7;strokeColor=#36598f;fontColor=#ffffff;fontSize=24;horizontal=0;">
+          <mxGeometry x="0" y="1500" width="60" height="290" as="geometry" />
+        </mxCell>
+        <mxCell id="rule-3" vertex="1" parent="flow" value="" style="line;strokeColor=#36598f;strokeWidth=1;">
+          <mxGeometry x="60" y="1500" width="1600" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="issue" vertex="1" parent="lane-0" value="发现设施问题" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#4775bb;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="70.0" y="104.0" width="260" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="fill" vertex="1" parent="lane-0" value="填写类型、位置和问题&#10;可附一张报修图片" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#4775bb;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="70.0" y="190.0" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="send" vertex="1" parent="lane-0" value="提交工单" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#4775bb;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="70.0" y="309.0" width="260" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="check" vertex="1" parent="lane-1" value="信息是否&#10;合规" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rhombus;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#3f64a7;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="88.0" y="280.0" width="224" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="new" vertex="1" parent="lane-1" value="待派单&#10;按类型设置优先级" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#4775bb;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="70.0" y="445.0" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="review" vertex="1" parent="lane-2" value="查看待派单队列&#10;核对工单信息" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#4775bb;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="70.0" y="445.0" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="cancel" vertex="1" parent="lane-0" value="本人可撤销&#10;详见第 2 页" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#4775bb;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="70.0" y="445.0" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="valid" vertex="1" parent="lane-2" value="是否受理" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rhombus;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#3f64a7;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="88.0" y="590.0" width="224" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="reject" vertex="1" parent="lane-1" value="驳回并记录原因&#10;详见第 2 页" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#4775bb;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="70.0" y="610.0" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="choose" vertex="1" parent="lane-2" value="选择启用且在岗的&#10;检修人员" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#4775bb;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="70.0" y="765.0" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="dispatch" vertex="1" parent="lane-2" value="审核并派单&#10;调级须写明原因" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#4775bb;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="70.0" y="905.0" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="assigned" vertex="1" parent="lane-1" value="待接单&#10;记录检修人与派单日志" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#4775bb;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="70.0" y="905.0" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="task" vertex="1" parent="lane-3" value="查看分派给本人的任务" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#4775bb;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="70.0" y="1079.0" width="260" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="take" vertex="1" parent="lane-3" value="接单" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#4775bb;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="70.0" y="1209.0" width="260" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="repair" vertex="1" parent="lane-1" value="检修中&#10;记录接单人和时间" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#4775bb;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="70.0" y="1200.0" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="change" vertex="1" parent="lane-2" value="接单前可改派&#10;详见第 3 页" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#4775bb;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="70.0" y="1070.0" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="work" vertex="1" parent="lane-3" value="现场检修" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#4775bb;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="70.0" y="1339.0" width="260" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="finish" vertex="1" parent="lane-3" value="填写完工说明&#10;提交完工" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#4775bb;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="70.0" y="1490.0" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="done" vertex="1" parent="lane-1" value="已完成&#10;记录说明与完工时间" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#4775bb;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="70.0" y="1490.0" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="read" vertex="1" parent="lane-0" value="打开工单详情&#10;查看处理结果" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#4775bb;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="70.0" y="1490.0" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="end" vertex="1" parent="lane-0" value="本次流程结束" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#4775bb;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="70.0" y="1619.0" width="260" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="issue-fill" edge="1" parent="lane-0" source="issue" target="fill" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4770ad;strokeWidth=1.4;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fill-send" edge="1" parent="lane-0" source="fill" target="send" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4770ad;strokeWidth=1.4;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="send-check" edge="1" parent="flow" source="send" target="check" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4770ad;strokeWidth=1.4;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="check-fill" edge="1" parent="flow" source="check" target="fill" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4770ad;strokeWidth=1.4;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=0;entryX=1;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="660" y="300" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="check-fill-label" parent="check-fill" value="不通过" vertex="1" connectable="0" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;edgeLabel;whiteSpace=nowrap;overflow=visible;align=center;verticalAlign=middle;resizable=0;fontSize=18;fontColor=#4770ad;labelBackgroundColor=#ffffff;spacing=2;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-3" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="check-new" edge="1" parent="lane-1" source="check" target="new" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4770ad;strokeWidth=1.4;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="check-new-label" parent="check-new" value="通过" vertex="1" connectable="0" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;edgeLabel;whiteSpace=nowrap;overflow=visible;align=center;verticalAlign=middle;resizable=0;fontSize=18;fontColor=#4770ad;labelBackgroundColor=#ffffff;spacing=2;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="28" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="new-cancel" edge="1" parent="flow" source="new" target="cancel" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4770ad;strokeWidth=1.4;endArrow=block;endFill=1;endSize=7;exitX=0;exitY=0.5;entryX=1;entryY=0.5;dashed=1;dashPattern=3 3;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="new-review" edge="1" parent="flow" source="new" target="review" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4770ad;strokeWidth=1.4;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="review-valid" edge="1" parent="lane-2" source="review" target="valid" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4770ad;strokeWidth=1.4;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="valid-reject" edge="1" parent="flow" source="valid" target="reject" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4770ad;strokeWidth=1.4;endArrow=block;endFill=1;endSize=7;exitX=0;exitY=0.5;entryX=1;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="valid-reject-label" parent="valid-reject" value="否" vertex="1" connectable="0" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;edgeLabel;whiteSpace=nowrap;overflow=visible;align=center;verticalAlign=middle;resizable=0;fontSize=18;fontColor=#4770ad;labelBackgroundColor=#ffffff;spacing=2;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="valid-choose" edge="1" parent="lane-2" source="valid" target="choose" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4770ad;strokeWidth=1.4;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="valid-choose-label" parent="valid-choose" value="是" vertex="1" connectable="0" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;edgeLabel;whiteSpace=nowrap;overflow=visible;align=center;verticalAlign=middle;resizable=0;fontSize=18;fontColor=#4770ad;labelBackgroundColor=#ffffff;spacing=2;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="20" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="choose-dispatch" edge="1" parent="lane-2" source="choose" target="dispatch" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4770ad;strokeWidth=1.4;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dispatch-assigned" edge="1" parent="flow" source="dispatch" target="assigned" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4770ad;strokeWidth=1.4;endArrow=block;endFill=1;endSize=7;exitX=0;exitY=0.5;entryX=1;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="assigned-task" edge="1" parent="flow" source="assigned" target="task" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4770ad;strokeWidth=1.4;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="660" y="1118" />
+              <mxPoint x="1460" y="1118" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="task-change" edge="1" parent="flow" source="task" target="change" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4770ad;strokeWidth=1.4;endArrow=block;endFill=1;endSize=7;exitX=0;exitY=0.5;entryX=1;entryY=0.5;dashed=1;dashPattern=3 3;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="task-take" edge="1" parent="lane-3" source="task" target="take" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4770ad;strokeWidth=1.4;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="take-repair" edge="1" parent="flow" source="take" target="repair" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4770ad;strokeWidth=1.4;endArrow=block;endFill=1;endSize=7;exitX=0;exitY=0.5;entryX=1;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="repair-work" edge="1" parent="flow" source="repair" target="work" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4770ad;strokeWidth=1.4;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=1;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="660" y="1440" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="work-finish" edge="1" parent="lane-3" source="work" target="finish" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4770ad;strokeWidth=1.4;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="finish-done" edge="1" parent="flow" source="finish" target="done" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4770ad;strokeWidth=1.4;endArrow=block;endFill=1;endSize=7;exitX=0;exitY=0.5;entryX=1;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="done-read" edge="1" parent="flow" source="done" target="read" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4770ad;strokeWidth=1.4;endArrow=block;endFill=1;endSize=7;exitX=0;exitY=0.5;entryX=1;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="read-end" edge="1" parent="lane-0" source="read" target="end" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4770ad;strokeWidth=1.4;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="02 驳回与撤销" id="s1-2">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1300" pageHeight="1180" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="flow" vertex="1" parent="1" value="设施问题反馈与检修系统——02 驳回与撤销（S1）" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;swimlane;startSize=70;horizontal=1;collapsible=0;container=1;fillColor=#3f64a7;swimlaneFillColor=#ffffff;strokeColor=#36598f;fontColor=#ffffff;fontSize=32;fontStyle=0;align=left;spacingLeft=16;">
+          <mxGeometry x="20" y="20" width="1260" height="1140" as="geometry" />
+        </mxCell>
+        <mxCell id="lane-0" vertex="1" parent="flow" value="报修人（三类角色）" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;swimlane;startSize=60;horizontal=1;collapsible=0;container=1;fillColor=#3f64a7;swimlaneFillColor=#ffffff;strokeColor=#36598f;strokeWidth=1;fontColor=#ffffff;fontSize=24;fontStyle=0;">
+          <mxGeometry x="60" y="70" width="400" height="1070" as="geometry" />
+        </mxCell>
+        <mxCell id="lane-1" vertex="1" parent="flow" value="系统" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;swimlane;startSize=60;horizontal=1;collapsible=0;container=1;fillColor=#3f64a7;swimlaneFillColor=#ffffff;strokeColor=#36598f;strokeWidth=1;fontColor=#ffffff;fontSize=24;fontStyle=0;">
+          <mxGeometry x="460" y="70" width="400" height="1070" as="geometry" />
+        </mxCell>
+        <mxCell id="lane-2" vertex="1" parent="flow" value="管理人员" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;swimlane;startSize=60;horizontal=1;collapsible=0;container=1;fillColor=#3f64a7;swimlaneFillColor=#ffffff;strokeColor=#36598f;strokeWidth=1;fontColor=#ffffff;fontSize=24;fontStyle=0;">
+          <mxGeometry x="860" y="70" width="400" height="1070" as="geometry" />
+        </mxCell>
+        <mxCell id="phase-header" vertex="1" parent="flow" value="" style="rounded=0;fillColor=#3f64a7;strokeColor=#36598f;">
+          <mxGeometry x="0" y="70" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="phase-0" vertex="1" parent="flow" value="审核驳回" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;fillColor=#3f64a7;strokeColor=#36598f;fontColor=#ffffff;fontSize=24;horizontal=0;">
+          <mxGeometry x="0" y="130" width="60" height="505" as="geometry" />
+        </mxCell>
+        <mxCell id="phase-1" vertex="1" parent="flow" value="本人撤销" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;fillColor=#3f64a7;strokeColor=#36598f;fontColor=#ffffff;fontSize=24;horizontal=0;">
+          <mxGeometry x="0" y="635" width="60" height="505" as="geometry" />
+        </mxCell>
+        <mxCell id="rule-1" vertex="1" parent="flow" value="" style="line;strokeColor=#36598f;strokeWidth=1;">
+          <mxGeometry x="60" y="635" width="1200" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="review" vertex="1" parent="lane-2" value="审核待派单工单" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#4775bb;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="70.0" y="109.0" width="260" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="reason" vertex="1" parent="lane-2" value="决定驳回&#10;填写驳回原因" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#4775bb;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="70.0" y="235.0" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="check" vertex="1" parent="lane-1" value="仍为&#10;待派单" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rhombus;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#3f64a7;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="88.0" y="215.0" width="224" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="fail" vertex="1" parent="lane-1" value="驳回未生效&#10;返回最新状态" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#4775bb;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="70.0" y="100.0" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="stop" vertex="1" parent="lane-1" value="已驳回&#10;记录操作人、时间和原因" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#4775bb;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="70.0" y="420.0" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="view" vertex="1" parent="lane-0" value="查看原因&#10;仍需报修时另建新单" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#4775bb;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="70.0" y="420.0" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="review-reason" edge="1" parent="lane-2" source="review" target="reason" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4770ad;strokeWidth=1.4;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="reason-check" edge="1" parent="flow" source="reason" target="check" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4770ad;strokeWidth=1.4;endArrow=block;endFill=1;endSize=7;exitX=0;exitY=0.5;entryX=1;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="check-fail" edge="1" parent="lane-1" source="check" target="fail" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4770ad;strokeWidth=1.4;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=0;entryX=0.5;entryY=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="check-fail-label" parent="check-fail" value="否" vertex="1" connectable="0" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;edgeLabel;whiteSpace=nowrap;overflow=visible;align=center;verticalAlign=middle;resizable=0;fontSize=18;fontColor=#4770ad;labelBackgroundColor=#ffffff;spacing=2;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="20" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="check-stop" edge="1" parent="lane-1" source="check" target="stop" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4770ad;strokeWidth=1.4;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="check-stop-label" parent="check-stop" value="是" vertex="1" connectable="0" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;edgeLabel;whiteSpace=nowrap;overflow=visible;align=center;verticalAlign=middle;resizable=0;fontSize=18;fontColor=#4770ad;labelBackgroundColor=#ffffff;spacing=2;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="20" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="stop-view" edge="1" parent="flow" source="stop" target="view" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4770ad;strokeWidth=1.4;endArrow=block;endFill=1;endSize=7;exitX=0;exitY=0.5;entryX=1;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="request" vertex="1" parent="lane-0" value="打开本人待派单工单&#10;填写原因并撤销" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#4775bb;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="70.0" y="632.0" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="owner" vertex="1" parent="lane-1" value="本人提交且&#10;仍待派单" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rhombus;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#3f64a7;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="88.0" y="612.0" width="224" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="block" vertex="1" parent="lane-2" value="仍按原状态处理工单" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#4775bb;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="70.0" y="641.0" width="260" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="cancel" vertex="1" parent="lane-1" value="已取消&#10;记录操作人、时间和原因" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#4775bb;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="70.0" y="828.0" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="finish" vertex="1" parent="lane-0" value="查看撤销结果&#10;原工单只读" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#4775bb;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="70.0" y="828.0" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="queue" vertex="1" parent="lane-2" value="待派单队列中&#10;不再显示该工单" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#4775bb;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="70.0" y="828.0" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="request-owner" edge="1" parent="flow" source="request" target="owner" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4770ad;strokeWidth=1.4;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="owner-block" edge="1" parent="flow" source="owner" target="block" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4770ad;strokeWidth=1.4;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="owner-block-label" parent="owner-block" value="否，撤销无效" vertex="1" connectable="0" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;edgeLabel;whiteSpace=nowrap;overflow=visible;align=center;verticalAlign=middle;resizable=0;fontSize=18;fontColor=#4770ad;labelBackgroundColor=#ffffff;spacing=2;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="owner-cancel" edge="1" parent="lane-1" source="owner" target="cancel" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4770ad;strokeWidth=1.4;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="owner-cancel-label" parent="owner-cancel" value="是" vertex="1" connectable="0" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;edgeLabel;whiteSpace=nowrap;overflow=visible;align=center;verticalAlign=middle;resizable=0;fontSize=18;fontColor=#4770ad;labelBackgroundColor=#ffffff;spacing=2;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="20" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cancel-finish" edge="1" parent="flow" source="cancel" target="finish" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4770ad;strokeWidth=1.4;endArrow=block;endFill=1;endSize=7;exitX=0;exitY=0.5;entryX=1;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cancel-queue" edge="1" parent="flow" source="cancel" target="queue" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4770ad;strokeWidth=1.4;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="03 改派与接单" id="s1-3">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1300" pageHeight="1350" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="flow" vertex="1" parent="1" value="设施问题反馈与检修系统——03 改派与接单（S1）" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;swimlane;startSize=70;horizontal=1;collapsible=0;container=1;fillColor=#3f64a7;swimlaneFillColor=#ffffff;strokeColor=#36598f;fontColor=#ffffff;fontSize=32;fontStyle=0;align=left;spacingLeft=16;">
+          <mxGeometry x="20" y="20" width="1260" height="1310" as="geometry" />
+        </mxCell>
+        <mxCell id="lane-0" vertex="1" parent="flow" value="管理人员" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;swimlane;startSize=60;horizontal=1;collapsible=0;container=1;fillColor=#3f64a7;swimlaneFillColor=#ffffff;strokeColor=#36598f;strokeWidth=1;fontColor=#ffffff;fontSize=24;fontStyle=0;">
+          <mxGeometry x="60" y="70" width="400" height="1240" as="geometry" />
+        </mxCell>
+        <mxCell id="lane-1" vertex="1" parent="flow" value="系统" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;swimlane;startSize=60;horizontal=1;collapsible=0;container=1;fillColor=#3f64a7;swimlaneFillColor=#ffffff;strokeColor=#36598f;strokeWidth=1;fontColor=#ffffff;fontSize=24;fontStyle=0;">
+          <mxGeometry x="460" y="70" width="400" height="1240" as="geometry" />
+        </mxCell>
+        <mxCell id="lane-2" vertex="1" parent="flow" value="检修人员" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;swimlane;startSize=60;horizontal=1;collapsible=0;container=1;fillColor=#3f64a7;swimlaneFillColor=#ffffff;strokeColor=#36598f;strokeWidth=1;fontColor=#ffffff;fontSize=24;fontStyle=0;">
+          <mxGeometry x="860" y="70" width="400" height="1240" as="geometry" />
+        </mxCell>
+        <mxCell id="phase-header" vertex="1" parent="flow" value="" style="rounded=0;fillColor=#3f64a7;strokeColor=#36598f;">
+          <mxGeometry x="0" y="70" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="phase-0" vertex="1" parent="flow" value="待接单改派" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;fillColor=#3f64a7;strokeColor=#36598f;fontColor=#ffffff;fontSize=24;horizontal=0;">
+          <mxGeometry x="0" y="130" width="60" height="610" as="geometry" />
+        </mxCell>
+        <mxCell id="phase-1" vertex="1" parent="flow" value="接单校验" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;fillColor=#3f64a7;strokeColor=#36598f;fontColor=#ffffff;fontSize=24;horizontal=0;">
+          <mxGeometry x="0" y="740" width="60" height="570" as="geometry" />
+        </mxCell>
+        <mxCell id="rule-1" vertex="1" parent="flow" value="" style="line;strokeColor=#36598f;strokeWidth=1;">
+          <mxGeometry x="60" y="740" width="1200" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="open" vertex="1" parent="lane-0" value="选择待接单工单" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#4775bb;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="70.0" y="109.0" width="260" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="choose" vertex="1" parent="lane-0" value="另选启用且在岗人员&#10;填写改派原因" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#4775bb;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="70.0" y="240.0" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="valid" vertex="1" parent="lane-1" value="仍待接单且&#10;人选有效" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rhombus;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#3f64a7;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="88.0" y="220.0" width="224" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="fail" vertex="1" parent="lane-1" value="拒绝改派&#10;返回当前状态或原因" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#4775bb;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="70.0" y="100.0" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="ok" vertex="1" parent="lane-1" value="更新当前检修人&#10;状态仍为待接单" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#4775bb;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="70.0" y="410.0" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="log" vertex="1" parent="lane-1" value="同步记录原检修人、&#10;新检修人和改派原因" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#4775bb;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="70.0" y="547.0" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="query" vertex="1" parent="lane-2" value="新检修人查看任务&#10;原检修人失去接单权" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#4775bb;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="70.0" y="547.0" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="open-choose" edge="1" parent="lane-0" source="open" target="choose" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4770ad;strokeWidth=1.4;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="choose-valid" edge="1" parent="flow" source="choose" target="valid" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4770ad;strokeWidth=1.4;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="valid-fail" edge="1" parent="lane-1" source="valid" target="fail" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4770ad;strokeWidth=1.4;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=0;entryX=0.5;entryY=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="valid-fail-label" parent="valid-fail" value="否" vertex="1" connectable="0" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;edgeLabel;whiteSpace=nowrap;overflow=visible;align=center;verticalAlign=middle;resizable=0;fontSize=18;fontColor=#4770ad;labelBackgroundColor=#ffffff;spacing=2;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="20" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="valid-ok" edge="1" parent="lane-1" source="valid" target="ok" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4770ad;strokeWidth=1.4;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="valid-ok-label" parent="valid-ok" value="是" vertex="1" connectable="0" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;edgeLabel;whiteSpace=nowrap;overflow=visible;align=center;verticalAlign=middle;resizable=0;fontSize=18;fontColor=#4770ad;labelBackgroundColor=#ffffff;spacing=2;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="20" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ok-log" edge="1" parent="lane-1" source="ok" target="log" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4770ad;strokeWidth=1.4;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="log-query" edge="1" parent="flow" source="log" target="query" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4770ad;strokeWidth=1.4;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="take" vertex="1" parent="lane-2" value="发起接单请求" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#4775bb;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="70.0" y="741.0" width="260" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="current" vertex="1" parent="lane-1" value="待接单且&#10;指派给本人" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rhombus;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#3f64a7;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="88.0" y="712.0" width="224" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="stale" vertex="1" parent="lane-0" value="当前指派保持不变" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#4775bb;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="70.0" y="741.0" width="260" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="result" vertex="1" parent="lane-1" value="检修中&#10;同步写入接单日志" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#4775bb;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="70.0" y="910.0" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="work" vertex="1" parent="lane-2" value="执行现场检修" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#4775bb;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="70.0" y="919.0" width="260" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="nochange" vertex="1" parent="lane-0" value="不可再改派" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#4775bb;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="70.0" y="919.0" width="260" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="finish" vertex="1" parent="lane-2" value="填写说明并提交完工&#10;回到第 1 页完工流程" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#4775bb;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="70.0" y="1090.0" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="query-take" edge="1" parent="lane-2" source="query" target="take" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4770ad;strokeWidth=1.4;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="take-current" edge="1" parent="flow" source="take" target="current" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4770ad;strokeWidth=1.4;endArrow=block;endFill=1;endSize=7;exitX=0;exitY=0.5;entryX=1;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="current-stale" edge="1" parent="flow" source="current" target="stale" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4770ad;strokeWidth=1.4;endArrow=block;endFill=1;endSize=7;exitX=0;exitY=0.5;entryX=1;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="current-stale-label" parent="current-stale" value="否，接单无效" vertex="1" connectable="0" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;edgeLabel;whiteSpace=nowrap;overflow=visible;align=center;verticalAlign=middle;resizable=0;fontSize=18;fontColor=#4770ad;labelBackgroundColor=#ffffff;spacing=2;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="current-result" edge="1" parent="lane-1" source="current" target="result" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4770ad;strokeWidth=1.4;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="current-result-label" parent="current-result" value="是" vertex="1" connectable="0" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;edgeLabel;whiteSpace=nowrap;overflow=visible;align=center;verticalAlign=middle;resizable=0;fontSize=18;fontColor=#4770ad;labelBackgroundColor=#ffffff;spacing=2;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="20" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="result-nochange" edge="1" parent="flow" source="result" target="nochange" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4770ad;strokeWidth=1.4;endArrow=block;endFill=1;endSize=7;exitX=0;exitY=0.5;entryX=1;entryY=0.5;dashed=1;dashPattern=3 3;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="result-work" edge="1" parent="flow" source="result" target="work" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4770ad;strokeWidth=1.4;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="work-finish" edge="1" parent="lane-2" source="work" target="finish" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4770ad;strokeWidth=1.4;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="04 优先级设置与调整" id="s1-4">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1300" pageHeight="1480" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="flow" vertex="1" parent="1" value="设施问题反馈与检修系统——04 优先级设置与调整（S1）" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;swimlane;startSize=70;horizontal=1;collapsible=0;container=1;fillColor=#3f64a7;swimlaneFillColor=#ffffff;strokeColor=#36598f;fontColor=#ffffff;fontSize=32;fontStyle=0;align=left;spacingLeft=16;">
+          <mxGeometry x="20" y="20" width="1260" height="1440" as="geometry" />
+        </mxCell>
+        <mxCell id="lane-0" vertex="1" parent="flow" value="管理人员" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;swimlane;startSize=60;horizontal=1;collapsible=0;container=1;fillColor=#3f64a7;swimlaneFillColor=#ffffff;strokeColor=#36598f;strokeWidth=1;fontColor=#ffffff;fontSize=24;fontStyle=0;">
+          <mxGeometry x="60" y="70" width="400" height="1370" as="geometry" />
+        </mxCell>
+        <mxCell id="lane-1" vertex="1" parent="flow" value="系统" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;swimlane;startSize=60;horizontal=1;collapsible=0;container=1;fillColor=#3f64a7;swimlaneFillColor=#ffffff;strokeColor=#36598f;strokeWidth=1;fontColor=#ffffff;fontSize=24;fontStyle=0;">
+          <mxGeometry x="460" y="70" width="400" height="1370" as="geometry" />
+        </mxCell>
+        <mxCell id="lane-2" vertex="1" parent="flow" value="报修人（三类角色）" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;swimlane;startSize=60;horizontal=1;collapsible=0;container=1;fillColor=#3f64a7;swimlaneFillColor=#ffffff;strokeColor=#36598f;strokeWidth=1;fontColor=#ffffff;fontSize=24;fontStyle=0;">
+          <mxGeometry x="860" y="70" width="400" height="1370" as="geometry" />
+        </mxCell>
+        <mxCell id="phase-header" vertex="1" parent="flow" value="" style="rounded=0;fillColor=#3f64a7;strokeColor=#36598f;">
+          <mxGeometry x="0" y="70" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="phase-0" vertex="1" parent="flow" value="设置默认值" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;fillColor=#3f64a7;strokeColor=#36598f;fontColor=#ffffff;fontSize=24;horizontal=0;">
+          <mxGeometry x="0" y="130" width="60" height="355" as="geometry" />
+        </mxCell>
+        <mxCell id="phase-1" vertex="1" parent="flow" value="新单定级" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;fillColor=#3f64a7;strokeColor=#36598f;fontColor=#ffffff;fontSize=24;horizontal=0;">
+          <mxGeometry x="0" y="485" width="60" height="355" as="geometry" />
+        </mxCell>
+        <mxCell id="rule-1" vertex="1" parent="flow" value="" style="line;strokeColor=#36598f;strokeWidth=1;">
+          <mxGeometry x="60" y="485" width="1200" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="phase-2" vertex="1" parent="flow" value="审核调级" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;fillColor=#3f64a7;strokeColor=#36598f;fontColor=#ffffff;fontSize=24;horizontal=0;">
+          <mxGeometry x="0" y="840" width="60" height="600" as="geometry" />
+        </mxCell>
+        <mxCell id="rule-2" vertex="1" parent="flow" value="" style="line;strokeColor=#36598f;strokeWidth=1;">
+          <mxGeometry x="60" y="840" width="1200" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="init" vertex="1" parent="lane-1" value="初始化六类工单规则&#10;默认均为一般" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#4775bb;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="70.0" y="99.0" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="set" vertex="1" parent="lane-0" value="选择工单类型&#10;设置一般或紧急" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#4775bb;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="70.0" y="99.0" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="save" vertex="1" parent="lane-1" value="保存默认值和修改人&#10;仅对新工单生效" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#4775bb;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="70.0" y="255.0" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="history" vertex="1" parent="lane-2" value="查看既有工单&#10;原优先级保持不变" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#4775bb;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="70.0" y="255.0" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="init-set" edge="1" parent="flow" source="init" target="set" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4770ad;strokeWidth=1.4;endArrow=block;endFill=1;endSize=7;exitX=0;exitY=0.5;entryX=1;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="set-save" edge="1" parent="flow" source="set" target="save" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4770ad;strokeWidth=1.4;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=1;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="260" y="365" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="save-history" edge="1" parent="flow" source="save" target="history" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4770ad;strokeWidth=1.4;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.5;entryX=0;entryY=0.5;dashed=1;dashPattern=3 3;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="post" vertex="1" parent="lane-2" value="选择工单类型并提交&#10;不能自选优先级" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#4775bb;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="70.0" y="470.0" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="apply" vertex="1" parent="lane-1" value="按工单类型&#10;读取当前默认优先级" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#4775bb;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="70.0" y="470.0" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="order" vertex="1" parent="lane-1" value="工单保存本次优先级&#10;进入待派单队列" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#4775bb;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="70.0" y="635.0" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="review" vertex="1" parent="lane-0" value="核对现场情况&#10;选择合适的检修人" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#4775bb;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="70.0" y="635.0" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="post-apply" edge="1" parent="flow" source="post" target="apply" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4770ad;strokeWidth=1.4;endArrow=block;endFill=1;endSize=7;exitX=0;exitY=0.5;entryX=1;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="apply-order" edge="1" parent="lane-1" source="apply" target="order" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4770ad;strokeWidth=1.4;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="order-review" edge="1" parent="flow" source="order" target="review" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4770ad;strokeWidth=1.4;endArrow=block;endFill=1;endSize=7;exitX=0;exitY=0.5;entryX=1;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="adjust" vertex="1" parent="lane-0" value="是否需要&#10;调整优先级" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rhombus;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#3f64a7;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="88.0" y="815.0" width="224" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="reason" vertex="1" parent="lane-0" value="选择新优先级&#10;填写调整原因" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#4775bb;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="70.0" y="1010.0" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="keep" vertex="1" parent="lane-1" value="保留工单原有优先级" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#4775bb;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="70.0" y="844.0" width="260" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="submit" vertex="1" parent="lane-1" value="校验派单信息&#10;调整档位须有原因" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#4775bb;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="70.0" y="1010.0" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="result" vertex="1" parent="lane-1" value="待接单&#10;记录派单及调级日志" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#4775bb;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="70.0" y="1210.0" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="view" vertex="1" parent="lane-2" value="查看工单优先级&#10;和当前状态" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;rounded=0;strokeWidth=1;strokeColor=#b8c4d5;fillColor=#4775bb;fontColor=#ffffff;fontSize=22;spacing=5;">
+          <mxGeometry x="70.0" y="1210.0" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="review-adjust" edge="1" parent="lane-0" source="review" target="adjust" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4770ad;strokeWidth=1.4;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="adjust-reason" edge="1" parent="lane-0" source="adjust" target="reason" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4770ad;strokeWidth=1.4;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="adjust-reason-label" parent="adjust-reason" value="是" vertex="1" connectable="0" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;edgeLabel;whiteSpace=nowrap;overflow=visible;align=center;verticalAlign=middle;resizable=0;fontSize=18;fontColor=#4770ad;labelBackgroundColor=#ffffff;spacing=2;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="20" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="adjust-keep" edge="1" parent="flow" source="adjust" target="keep" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4770ad;strokeWidth=1.4;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="adjust-keep-label" parent="adjust-keep" value="否" vertex="1" connectable="0" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;edgeLabel;whiteSpace=nowrap;overflow=visible;align=center;verticalAlign=middle;resizable=0;fontSize=18;fontColor=#4770ad;labelBackgroundColor=#ffffff;spacing=2;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="keep-submit" edge="1" parent="lane-1" source="keep" target="submit" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4770ad;strokeWidth=1.4;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="reason-submit" edge="1" parent="flow" source="reason" target="submit" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4770ad;strokeWidth=1.4;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="submit-result" edge="1" parent="lane-1" source="submit" target="result" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4770ad;strokeWidth=1.4;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="result-view" edge="1" parent="flow" source="result" target="view" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4770ad;strokeWidth=1.4;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
